@@ -1,0 +1,177 @@
+/* Base layout */
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; }
+.page-wrap {
+  background: #f5f7fa;
+  min-height: 100vh;
+  padding: 32px 16px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Card */
+.resume-card {
+  width: 100%;
+  max-width: 900px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.12);
+  overflow: hidden;
+  border: 1px solid #e0e0e0;
+}
+
+/* Top bar */
+.topbar {
+  background: #2c6ed5;
+  padding: 14px 16px;
+  border-bottom: 4px solid #1b4c99;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+}
+.brand {
+  color: #ffffff;
+  font-weight: 700;
+  margin-right: 12px;
+}
+.nav-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.chip {
+  background: #ffffff;
+  color: #2c6ed5;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-weight: 600;
+  border: 1px solid #2c6ed5;
+  transition: all 0.2s ease;
+}
+.chip:hover { background: #2c6ed5; color: #fff; }
+
+/* Hero */
+.hero { text-align: center; padding: 18px 16px 8px; }
+.hero h1 { margin: 6px 0 0; font-size: 28px; }
+.hero h2 { margin: 4px 0 10px; font-size: 24px; }
+.contact a { color: #2c6ed5; text-decoration: none; }
+.contact a:hover { text-decoration: underline; }
+
+/* Content panel */
+.content {
+  background: #fdfdfd;
+  margin: 16px;
+  padding: 16px 20px;
+  border-left: 6px solid #1b4c99;
+  border-radius: 10px;
+}
+
+/* Photo on right with text wrap */
+.profile-pic {
+  float: right;
+  width: 180px;
+  height: auto;
+  margin: 0 0 16px 16px;
+  border-radius: 8px;
+  border: 3px solid #2c6ed5;
+}
+
+/* Headings + lists */
+.content h3 { margin-top: 20px; color: #2c6ed5; }
+ul { margin: 8px 0 16px 20px; }
+ul.tight li { margin-bottom: 4px; }
+
+/* Left/right split (title vs dates) */
+.row-split {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+}
+.dates { color: #666; font-style: italic; }
+
+/* Utilities */
+.clear { clear: both; }
+
+/* Responsive */
+@media (max-width: 600px) {
+  .profile-pic { float: none; display: block; margin: 0 auto 12px; }
+  .row-split { flex-direction: column; gap: 4px; }
+}
+.project-banner {
+  display: block;
+  margin: 20px auto;
+  width: 700px;          /* wider */
+  height: 300px;         /* shorter */
+  object-fit: contain;   /* makes entire image fit without cropping */
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.robot-photo {
+  display: block;
+  margin: 20px auto;
+  width: 700px;          /* wider */
+  height: 300px;         /* shorter */
+  object-fit: contain;   /* makes entire image fit without cropping */
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.robot2-photo {
+  display: block;
+  margin: 20px auto;
+  width: 700px;          /* wider */
+  height: 300px;         /* shorter */
+  object-fit: contain;   /* makes entire image fit without cropping */
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.circuit-photo {
+  display: block;
+  margin: 20px auto;
+  width: 700px;          /* wider */
+  height: 300px;         /* shorter */
+  object-fit: contain;   /* makes entire image fit without cropping */
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.golf-photo {
+  float: right;
+  width: 180px;
+  height: auto;
+  margin: 0 0 0px 0px;
+  border-radius: 8px;
+  border: 3px solid #000000;
+}
+.clearfix {
+  clear: both;   /* makes sure next block starts below floated images */
+}
+.gym-photo {
+  float: right;
+  width: 190px;
+  height: auto;
+  margin: 0 0 0px 0px;
+  border-radius: 8px;
+  border: 3px solid #000000;
+}
+.hobbies {
+  padding-left: 20px;
+}
+.game-photo {
+  float: right;
+  width: 190px;
+  height: auto;
+  margin: 0 0 0px 0px;
+  border-radius: 8px;
+  border: 3px solid #000000;
+}
+.code-photo {
+  float: right;
+  width: 190px;
+  height: auto;
+  margin: 0 0 0px 0px;
+  border-radius: 8px;
+  border: 3px solid #000000;
+}
